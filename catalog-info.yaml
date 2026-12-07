@@ -1,0 +1,10 @@
+apiVersion: backstage.io/v1alpha1
+kind: System
+metadata:
+  name: ledger
+  title: Ledger
+  description: Keeps the books for every payment and order
+  tags: [finance]
+spec:
+  owner: group:default/finance-team
+  domain: finance
